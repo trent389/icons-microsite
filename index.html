@@ -17,7 +17,7 @@ layout: null
 <meta name="theme-color" content="#0E0E11">
 <link rel="icon" href="{{ '/assets/img/favicon.png' | relative_url }}">
 <link rel="stylesheet" href="https://use.typekit.net/oba5gda.css">
-<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 <script>
 /* Site color: baby blue on the first visit, then the next color in the palette on each visit after that. */
 (function () {
@@ -120,7 +120,7 @@ layout: null
 
 <section class="visit bub-one">
   <div class="map">
-    <iframe title="Map showing {{ s.venue }} at {{ s.address }}" src="https://www.google.com/maps?q={{ s.map_search | url_encode }}&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    <iframe style="position:absolute;inset:0;width:100%;height:100%;border:0" title="Map showing {{ s.venue }} at {{ s.address }}" src="https://www.google.com/maps?q={{ s.map_search | url_encode }}&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
     <div class="map-label">{{ s.map_label }}</div>
   </div>
   <div class="closing">
@@ -148,6 +148,6 @@ layout: null
 window.ICONS_BASE = {{ site.baseurl | default: "" | jsonify }};
 window.ICONS_ARTISTS = {{ site.data.artists | jsonify }};
 </script>
-<script src="{{ '/assets/js/site.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/site.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 </body>
 </html>
