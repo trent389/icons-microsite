@@ -1,0 +1,76 @@
+media:
+  input: assets/img
+  output: /assets/img
+
+content:
+  - name: copy
+    label: Site copy
+    type: file
+    path: _data/site.yml
+    fields:
+      - { name: page_title, label: "Browser tab and link-preview title", type: string }
+      - { name: page_description, label: "Link-preview and search description", type: text }
+      - { name: tagline, label: "Tagline (top of the page and bottom lockup)", type: string }
+      - { name: title, label: "Title", type: string }
+      - { name: subtitle_line_1, label: "Subtitle, line 1", type: string }
+      - { name: subtitle_line_2, label: "Subtitle, line 2", type: string }
+      - { name: dates, label: "Dates", type: string }
+      - { name: venue, label: "Venue", type: string }
+      - { name: neighborhood, label: "Neighborhood", type: string }
+      - { name: address, label: "Address", type: string }
+      - { name: reception, label: "Opening reception line", type: string }
+      - { name: intro_heading, label: "Big heading beside the first photo", type: string }
+      - { name: signup_label, label: "Sign-up line", type: string }
+      - { name: signup_embed, label: "Mailchimp embed code (leave empty to show the placeholder)", type: code, options: { language: html } }
+      - name: exhibition_text
+        label: "Exhibition text (bold = big condensed capitals)"
+        type: rich-text
+        options: { format: markdown, media: false }
+      - { name: performances, label: "Featured performances box", type: string }
+      - { name: about_heading, label: "About heading", type: string }
+      - name: about_text
+        label: "About National Sawdust text (bold = big condensed capitals)"
+        type: rich-text
+        options: { format: markdown, media: false }
+      - { name: quotes, label: "New York Times quotes (without quotation marks)", type: text, list: true }
+      - { name: bio_heading, label: "Bio heading", type: string }
+      - name: bio_page_1
+        label: "Bio, first page"
+        type: rich-text
+        options: { format: markdown, media: false }
+      - name: bio_page_2
+        label: "Bio, second page (after the arrow)"
+        type: rich-text
+        options: { format: markdown, media: false }
+      - { name: headshot, label: "Headshot", type: image }
+      - { name: headshot_alt, label: "Headshot description (for screen readers)", type: string }
+      - { name: map_label, label: "Map label", type: string }
+      - { name: footer_label, label: "Footer small line", type: string }
+      - { name: footer_link_text, label: "Footer link text", type: string }
+      - { name: footer_link_url, label: "Footer link address", type: string }
+      - { name: instagram_url, label: "Instagram link", type: string }
+
+  - name: artists
+    label: Artist photos
+    type: file
+    path: _data/artists.yml
+    list: true
+    fields:
+      - name: people
+        label: "Name(s) on the photo"
+        type: object
+        list: { min: 1, max: 2 }
+        fields:
+          - { name: name, label: Name, type: string }
+          - { name: description, label: Description, type: string }
+      - { name: photo, label: Photo, type: image }
+      - { name: width, label: "Photo width in pixels", type: number }
+      - { name: height, label: "Photo height in pixels", type: number }
+      - name: crop
+        label: "When the photo is trimmed, keep the"
+        type: select
+        options: { values: [center, top] }
+      - { name: lowercase, label: "Show the name in lowercase", type: boolean }
+      - { name: always_first, label: "Always show first in the top scroller", type: boolean }
+      - { name: reel_focus, label: "Top scroller: where to center a wide photo (0 = left, 100 = right)", type: number }
+      - { name: reel_focus_mobile, label: "Same, on phones", type: number }

@@ -1,0 +1,155 @@
+---
+layout: null
+---
+{%- assign s = site.data.site -%}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{ s.page_title }}</title>
+<meta name="description" content="{{ s.page_description | escape }}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ s.page_title | escape }}">
+<meta property="og:description" content="{{ s.page_description | escape }}">
+<meta property="og:image" content="{{ site.share_image | absolute_url }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0E0E11">
+<link rel="icon" href="{{ '/assets/img/favicon.png' | relative_url }}">
+<link rel="stylesheet" href="https://use.typekit.net/oba5gda.css">
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+<script>
+/* Site color: baby blue on the first visit, then the next color in the palette on each visit after that. */
+(function () {
+  var palette = ['#A8F0DE', '#6CC8F5', '#D98CF0', '#F5C518', '#F59AC8', '#F040E0'];
+  var visits = 0;
+  try { visits = parseInt(localStorage.getItem('icons-visits') || '0', 10) || 0; localStorage.setItem('icons-visits', String(visits + 1)); } catch (e) {}
+  var i = (1 + visits) % palette.length;
+  window.ICONS_ACCENT = i;
+  document.documentElement.style.setProperty('--accent', palette[i]);
+})();
+</script>
+</head>
+<body>
+<main class="page">
+
+<section class="hero hero-bub" aria-label="ICONS">
+  <div class="reel-sc" id="reel" aria-hidden="true"><div class="reel-track" id="reel-track"></div></div>
+  <div class="hero-tag">{{ s.tagline }}</div>
+  <div class="hero-lockup">
+    <button type="button" class="hero-enter" id="enter" aria-label="Enter the ICONS site">
+      <span class="hero-title">{{ s.title }}</span>
+      <span class="hero-sub">{{ s.subtitle_line_1 }}<br>{{ s.subtitle_line_2 }}</span>
+    </button>
+    <div class="logos"><span role="img" aria-label="National Sawdust" class="logo logo-ns"></span><span class="logos-x" aria-hidden="true">×</span><span role="img" aria-label="Bureau" class="logo logo-bu"></span></div>
+  </div>
+</section>
+
+<section class="details bub-one" id="details">
+  <div class="beams beams-reveal" aria-hidden="true">{% include beams.html %}</div>
+  <div class="det-t det-dates">{{ s.dates | replace_first: " ", '<br class="mbr"> ' }}</div>
+  <div class="det-t det-venue">{{ s.venue }}<br>{{ s.neighborhood }}<br>{{ s.address }}</div>
+  <div class="det-t det-reception">{{ s.reception }}</div>
+</section>
+
+<section class="bub">
+  <div class="bub-row">
+    <div class="slot" data-slot="D"></div>
+    <div class="panel panel-accent panel-intro">
+      <h2 class="intro-h">{{ s.intro_heading }}</h2>
+      <div class="signup-label">{{ s.signup_label }}</div>
+      {%- if s.signup_embed and s.signup_embed != "" %}
+      <div class="signup-form">{{ s.signup_embed }}</div>
+      {%- else %}
+      <div class="signup-placeholder" role="img" aria-label="Placeholder for the Mailchimp email sign-up">[ Mailchimp email sign-up ]</div>
+      {%- endif %}
+    </div>
+  </div>
+
+  <div class="bub-row photo-first">
+    <div class="panel panel-dark rich exhib">{{ s.exhibition_text | markdownify }}</div>
+    <div class="slot" data-slot="C"></div>
+  </div>
+
+  <div class="bub-row">
+    <div class="slot" data-slot="A"></div>
+    <div class="ns-box">
+      <div class="beams beams-ns" aria-hidden="true">{% include beams.html %}</div>
+      <div class="ns-box-inner"><div class="perf">{{ s.performances }}</div></div>
+    </div>
+  </div>
+
+  <div class="bub-row photo-first">
+    <div class="panel panel-accent rich about">
+      <h2 class="about-h">{{ s.about_heading }}</h2>
+      {{ s.about_text | markdownify }}
+    </div>
+    <div class="slot" data-slot="B"></div>
+  </div>
+
+  <div class="bub-row">
+    <div class="slot" data-slot="E"></div>
+    <div class="l5box">
+      <div class="beams beams-l5" aria-hidden="true">{% include beams.html %}</div>
+      <figure class="quotes">
+        {%- for q in s.quotes %}
+        <blockquote>“{{ q }}”</blockquote>
+        {%- endfor %}
+        <figcaption><span class="nyt-chip"><span role="img" aria-label="The New York Times" class="logo-nyt"></span></span></figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="bub-row photo-first">
+    <div class="panel panel-dark bio">
+      <h2 class="bio-h">{{ s.bio_heading }}</h2>
+      <div class="bio-pages">
+        <div class="bio-page" id="bio-1">
+          {{ s.bio_page_1 | markdownify }}
+          <div class="bio-nav bio-nav-next"><button type="button" class="bio-btn" id="bio-next" aria-label="Read more of Jill Steinberg’s bio"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+        </div>
+        <div class="bio-page" id="bio-2" aria-hidden="true">
+          {{ s.bio_page_2 | markdownify }}
+          <div class="bio-nav bio-nav-prev"><button type="button" class="bio-btn" id="bio-prev" aria-label="Back to the start of Jill Steinberg’s bio" tabindex="-1"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button></div>
+        </div>
+      </div>
+    </div>
+    <div class="headshot"><img src="{{ s.headshot | relative_url }}" alt="{{ s.headshot_alt | escape }}" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="visit bub-one">
+  <div class="map">
+    <img src="{{ '/assets/img/bureau-map.jpg' | relative_url }}" alt="Map of Tribeca showing {{ s.venue }} at {{ s.address }}" loading="lazy">
+    <div class="map-pin" aria-hidden="true"></div>
+    <div class="map-label">{{ s.map_label }}</div>
+    <div class="map-credit">© OpenStreetMap contributors</div>
+  </div>
+  <div class="closing">
+    <div class="beams beams-closing" aria-hidden="true">{% include beams.html %}</div>
+    <div class="closing-inner">
+      <div class="closing-tag">{{ s.tagline }}</div>
+      <div class="closing-mid">
+        <div class="closing-title">{{ s.title }}</div>
+        <div class="closing-sub">{{ s.subtitle_line_1 }}<br>{{ s.subtitle_line_2 }}</div>
+        <div class="closing-info">{{ s.dates }}<br>{{ s.venue }}<br>{{ s.neighborhood }}<br>{{ s.address }}</div>
+      </div>
+      <div class="closing-logos"><span role="img" aria-label="National Sawdust" class="logo logo-ns"></span><span role="img" aria-label="Bureau" class="logo logo-bu"></span></div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <span class="foot-link"><span class="foot-label">{{ s.footer_label }}</span><a href="{{ s.footer_link_url }}" target="_blank" rel="noopener">{{ s.footer_link_text }}</a></span>
+  <a class="foot-ig" href="{{ s.instagram_url }}" target="_blank" rel="noopener" aria-label="National Sawdust on Instagram"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+</footer>
+
+</main>
+
+<script>
+window.ICONS_BASE = {{ site.baseurl | default: "" | jsonify }};
+window.ICONS_ARTISTS = {{ site.data.artists | jsonify }};
+</script>
+<script src="{{ '/assets/js/site.js' | relative_url }}"></script>
+</body>
+</html>

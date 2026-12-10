@@ -1,0 +1,57 @@
+# All of the site's copy. Edit in Pages CMS, or here directly.
+# In the long text fields, **bold** text is shown in the big condensed capitals.
+
+page_title: "ICONS — A photography exhibition by Jill Steinberg"
+page_description: "ICONS brings together fifteen years of Jill Steinberg’s photographs of live performance. January 8–22, 2027 at Bureau Gallery, 112 Duane Street, Tribeca, NYC. Presented with National Sawdust."
+
+tagline: "Every icon needs a stage"
+title: "ICONS"
+subtitle_line_1: "A photography exhibition"
+subtitle_line_2: "by Jill Steinberg"
+
+dates: "January 8–22, 2027"
+venue: "Bureau Gallery"
+neighborhood: "Tribeca"
+address: "112 Duane Street NYC"
+reception: "Opening Reception January 8 at 6:00 PM"
+
+intro_heading: "10 years of ICONS in the making."
+signup_label: "Sign up to win an invite to the opening reception"
+# Paste the Mailchimp embedded form code here. Leave empty to show the placeholder box.
+signup_embed: ""
+
+exhibition_text: |-
+  **ICONS** brings together fifteen years of **Jill Steinberg’s** photographic work, captured primarily at **National Sawdust** and spanning the stages of the Barbican, Park Avenue Armory, the Kennedy Center, and beyond.
+
+  The exhibition celebrates Steinberg’s rare gift for rendering the ephemeral timeless: a gesture, a breath, the fleeting instant when a performer disappears into the work.
+
+  Through her lens, living legends such as **Laurie Anderson, Philip Glass,** and **Yo-Yo Ma** appear alongside the visionary artists shaping what comes next.
+
+performances: "Special featured performances by Andy Akiho, Jeffrey Zeigler, and Eve Gigliotti"
+
+about_heading: "About National Sawdust"
+about_text: |-
+  **National Sawdust** is a dynamic non-profit cultural institution that commissions, produces, and presents programming rooted in sound and supports multidisciplinary artists and arts organizations in the creation of innovative new work.
+
+  Founded in 2015, National Sawdust operates out of an intimate space, equipped with a state-of-the-art Meyer spatial sound system, in Williamsburg, Brooklyn, where it is one of the few remaining cultural venues. Composer **Paola Prestini**, who co-founded National Sawdust, serves as its artistic director, alongside **Jill Steinberg**, who serves as board president, making National Sawdust one of the few New York cultural institutions led by women.
+
+quotes:
+  - "The city’s most vital new-music hall"
+  - "A triumphantly successful performance space that stands for a hip, sophisticated brand of new music."
+
+bio_heading: "Jill Steinberg"
+bio_page_1: |-
+  Jill Steinberg is a photographer who captures the many incarnations of live performance from opera to theater to dance to jazz to orchestral and chamber music to film. She thrives on getting candid shots of deep expression and flow that few have access to. She has photographed indoors and outside, during daylight, at dusk and at midnight. Her work has taken her across the globe, from National Sawdust, the home for musicians in Brooklyn she helped found, to The Kennedy Center, The Park Avenue Armory, the Barbican Centre, Teatro Manzoni in Milan, The Monte Carlo Opera House, the Banff Theatre in Canada, and Disney Hall in LA. She has worked with Beth Morrison Projects, Heartbeat Opera, Sister Sylvester, and the terraNOVA Collective among other smaller organizations, and has been published in The New York Times, The Wall Street Journal, Time Out New York, Time Out Amsterdam, BOMB, and on NASA’s website.
+bio_page_2: |-
+  Jill Steinberg is the Board President of National Sawdust. She is both a member and the official photographer of the Up Until Now Collective that develops and produces new interdisciplinary work that explores empathy, intimacy and community. Steinberg is the Board chair of VisionIntoArt. She is a champion of, and photographer for, Sister Sylvester, a performance and filmmaker who works with new technologies to make cross-species collaborations, essay films and lecture performances.
+
+  Steinberg is a Professional Company Member of OPERA America, and a former member of OPERA America’s Board of Directors. She is also a former Board member of Heartbeat Opera, whose mission is to create incisive adaptations and revelatory arrangements of classics, reimagining them for the here and now. She and her husband, William Steinberg, are founding donors to the National Opera Center.
+headshot: "/assets/img/jill-steinberg.jpg"
+headshot_alt: "Jill Steinberg holding her camera"
+
+map_label: "Bureau · 112 Duane St"
+
+footer_label: "See ICONS in action at"
+footer_link_text: "nationalsawdust.org"
+footer_link_url: "https://www.nationalsawdust.org"
+instagram_url: "https://www.instagram.com/nationalsawdust/?hl=en"

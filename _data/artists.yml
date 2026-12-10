@@ -1,0 +1,175 @@
+# The artist photos. The page shuffles them on every visit:
+# some go in the top scroller, five go in the sections further down.
+# crop: which part of the photo to keep when it's trimmed (center or top).
+# reel_focus / reel_focus_mobile: where the top scroller centers a wide photo, 0 = left edge, 100 = right edge.
+# width / height: the photo's size in pixels (fills in automatically if left blank).
+
+- people:
+    - name: "Anthony Roth Costanzo"
+      description: "opera star and countertenor"
+  photo: "/assets/img/artists/anthony-roth-costanzo.jpg"
+  width: 1600
+  height: 1224
+  crop: center
+  lowercase: false
+  always_first: false
+  reel_focus: 50
+  reel_focus_mobile: 50
+- people:
+    - name: "Dai Matsuoka"
+      description: "Butoh dancer, choreographer, and director"
+    - name: "Jeffrey Zeigler"
+      description: "cellist and composer"
+  photo: "/assets/img/artists/dai-matsuoka-jeffrey-zeigler.jpg"
+  width: 1200
+  height: 1600
+  crop: center
+  lowercase: false
+  always_first: false
+  reel_focus: 50
+  reel_focus_mobile: 50
+- people:
+    - name: "David Adam Moore"
+      description: "baritone and artist in David T. Little's Soldier Songs"
+  photo: "/assets/img/artists/david-adam-moore.jpg"
+  width: 1413
+  height: 1600
+  crop: center
+  lowercase: false
+  always_first: false
+  reel_focus: 50
+  reel_focus_mobile: 50
+- people:
+    - name: "Du Yun"
+      description: "composer, musician, and performance artist"
+  photo: "/assets/img/artists/du-yun.jpg"
+  width: 1060
+  height: 1600
+  crop: top
+  lowercase: false
+  always_first: false
+  reel_focus: 50
+  reel_focus_mobile: 50
+- people:
+    - name: "esperanza spalding"
+      description: "bassist, singer, songwriter, and composer"
+  photo: "/assets/img/artists/esperanza-spalding.jpg"
+  width: 1227
+  height: 1600
+  crop: center
+  lowercase: true
+  always_first: false
+  reel_focus: 50
+  reel_focus_mobile: 50
+- people:
+    - name: "Foday Musa Suso"
+      description: "musician and composer"
+  photo: "/assets/img/artists/foday-musa-suso.jpg"
+  width: 1214
+  height: 1600
+  crop: center
+  lowercase: false
+  always_first: false
+  reel_focus: 50
+  reel_focus_mobile: 50
+- people:
+    - name: "Jeffrey Zeigler"
+      description: "cellist and composer"
+  photo: "/assets/img/artists/jeffrey-zeigler.jpg"
+  width: 1600
+  height: 1066
+  crop: center
+  lowercase: false
+  always_first: false
+  reel_focus: 55
+  reel_focus_mobile: 55
+- people:
+    - name: "Jessye Norman"
+      description: "opera legend and soprano"
+  photo: "/assets/img/artists/jessye-norman.jpg"
+  width: 1600
+  height: 1124
+  crop: center
+  lowercase: false
+  always_first: false
+  reel_focus: 50
+  reel_focus_mobile: 50
+- people:
+    - name: "Laurie Anderson"
+      description: "artist, musician, and filmmaker"
+  photo: "/assets/img/artists/laurie-anderson.jpg"
+  width: 1200
+  height: 1600
+  crop: top
+  lowercase: false
+  always_first: false
+  reel_focus: 50
+  reel_focus_mobile: 50
+- people:
+    - name: "Magos Herrera"
+      description: "jazz singer and composer"
+  photo: "/assets/img/artists/magos-herrera.jpg"
+  width: 1600
+  height: 1221
+  crop: center
+  lowercase: false
+  always_first: false
+  reel_focus: 62
+  reel_focus_mobile: 62
+- people:
+    - name: "Maya Beiser"
+      description: "cellist"
+    - name: "Erika Harrsch"
+      description: "artist"
+  photo: "/assets/img/artists/maya-beiser-erika-harrsch.jpg"
+  width: 1300
+  height: 1170
+  crop: center
+  lowercase: false
+  always_first: false
+  reel_focus: 50
+  reel_focus_mobile: 50
+- people:
+    - name: "Measha Brueggergosman-Lee"
+      description: "soprano, in composer Paola Prestini's Old Man and the Sea"
+  photo: "/assets/img/artists/measha-brueggergosman-lee.jpg"
+  width: 1600
+  height: 914
+  crop: center
+  lowercase: false
+  always_first: true
+  reel_focus: 50
+  reel_focus_mobile: 9
+- people:
+    - name: "Meredith Monk"
+      description: "composer and performer"
+  photo: "/assets/img/artists/meredith-monk.jpg"
+  width: 1200
+  height: 1600
+  crop: center
+  lowercase: false
+  always_first: false
+  reel_focus: 50
+  reel_focus_mobile: 50
+- people:
+    - name: "Philip Glass"
+      description: "composer and pianist"
+  photo: "/assets/img/artists/philip-glass.jpg"
+  width: 1600
+  height: 1068
+  crop: center
+  lowercase: false
+  always_first: false
+  reel_focus: 50
+  reel_focus_mobile: 50
+- people:
+    - name: "Ryuichi Sakamoto"
+      description: "composer and musician"
+  photo: "/assets/img/artists/ryuichi-sakamoto.jpg"
+  width: 1600
+  height: 1068
+  crop: center
+  lowercase: false
+  always_first: false
+  reel_focus: 50
+  reel_focus_mobile: 50

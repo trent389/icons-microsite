@@ -1,0 +1,7 @@
+# Jekyll settings for GitHub Pages. You shouldn't need to change these.
+title: ICONS
+share_image: /assets/img/share.jpg
+markdown: kramdown
+exclude:
+  - README.md
+  - .pages.yml
