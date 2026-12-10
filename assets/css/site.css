@@ -41,6 +41,8 @@ img { display: block; }
 .hero-lockup { position: absolute; left: 50%; bottom: clamp(24px, 4.5vh, 44px); transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: clamp(16px, 3vh, 30px); }
 .hero-enter { background: none; border: 0; padding: 0; cursor: pointer; color: var(--accent); display: flex; flex-direction: column; align-items: center; gap: 14px; }
 .hero-title { font: var(--w-title) clamp(130px, 24vh, 240px)/.82 var(--font-display); }
+/* The ICONS wordmark: a touch heavier than the font's heaviest weight, and tighter. */
+.hero-title, .closing-title { letter-spacing: var(--icons-tracking, -.035em); -webkit-text-stroke: var(--icons-stroke, .022em) currentColor; paint-order: stroke fill; margin-right: .035em; }
 .hero-sub { font: 700 clamp(24px, 3.6vh, 36px)/1.05 var(--font-display); text-transform: uppercase; text-align: center; }
 .logos { display: flex; align-items: center; gap: 16px; }
 .logos-x { color: var(--accent); font: 400 18px/1 var(--font-body); }
