@@ -120,10 +120,8 @@ layout: null
 
 <section class="visit bub-one">
   <div class="map">
-    <img src="{{ '/assets/img/bureau-map.jpg' | relative_url }}" alt="Map of Tribeca showing {{ s.venue }} at {{ s.address }}" loading="lazy">
-    <div class="map-pin" aria-hidden="true"></div>
+    <iframe title="Map showing {{ s.venue }} at {{ s.address }}" src="https://www.google.com/maps?q={{ s.map_search | url_encode }}&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
     <div class="map-label">{{ s.map_label }}</div>
-    <div class="map-credit">© OpenStreetMap contributors</div>
   </div>
   <div class="closing">
     <div class="beams beams-closing" aria-hidden="true">{% include beams.html %}</div>

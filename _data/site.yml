@@ -50,6 +50,8 @@ headshot: "/assets/img/jill-steinberg.jpg"
 headshot_alt: "Jill Steinberg holding her camera"
 
 map_label: "Bureau · 112 Duane St"
+# What the Google map searches for and centers on.
+map_search: "Bureau Gallery, 112 Duane Street, New York, NY 10007"
 
 footer_label: "See ICONS in action at"
 footer_link_text: "nationalsawdust.org"

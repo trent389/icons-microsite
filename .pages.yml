@@ -45,6 +45,7 @@ content:
       - { name: headshot, label: "Headshot", type: image }
       - { name: headshot_alt, label: "Headshot description (for screen readers)", type: string }
       - { name: map_label, label: "Map label", type: string }
+      - { name: map_search, label: "Map location (what Google Maps searches for)", type: string }
       - { name: footer_label, label: "Footer small line", type: string }
       - { name: footer_link_text, label: "Footer link text", type: string }
       - { name: footer_link_url, label: "Footer link address", type: string }
