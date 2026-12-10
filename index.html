@@ -60,6 +60,12 @@ layout: null
       <div class="signup-label">{{ s.signup_label }}</div>
       {%- if s.signup_embed and s.signup_embed != "" %}
       <div class="signup-form">{{ s.signup_embed }}</div>
+      {%- elsif s.signup_form_action and s.signup_form_action != "" %}
+      <form class="signup-form signup-inline" action="{{ s.signup_form_action }}" method="post" target="_blank">
+        <label class="sr-only" for="signup-email">Email address</label>
+        <input id="signup-email" type="email" name="EMAIL" placeholder="Email address" autocomplete="email" required>
+        <button type="submit">{{ s.signup_button | default: "Sign up" }}</button>
+      </form>
       {%- else %}
       <div class="signup-placeholder" role="img" aria-label="Placeholder for the Mailchimp email sign-up">[ Mailchimp email sign-up ]</div>
       {%- endif %}

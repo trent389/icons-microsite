@@ -21,7 +21,9 @@ content:
       - { name: reception, label: "Opening reception line", type: string }
       - { name: intro_heading, label: "Big heading beside the first photo", type: string }
       - { name: signup_label, label: "Sign-up line", type: string }
-      - { name: signup_embed, label: "Mailchimp embed code (leave empty to show the placeholder)", type: code, options: { language: html } }
+      - { name: signup_form_action, label: "Mailchimp form address (from the ICONS Mailchimp page)", type: string }
+      - { name: signup_button, label: "Sign-up button text", type: string }
+      - { name: signup_embed, label: "Optional: full Mailchimp embed code (replaces the form above)", type: code, options: { language: html } }
       - name: exhibition_text
         label: "Exhibition text (bold = big condensed capitals)"
         type: rich-text

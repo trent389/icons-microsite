@@ -70,6 +70,13 @@ img { display: block; }
 .signup-label { align-self: flex-start; background: var(--ink); color: var(--accent); padding: 6px 12px; font: 700 clamp(18px, 1.6vw, 24px)/1.1 var(--font-display); text-transform: uppercase; letter-spacing: .03em; }
 .signup-placeholder { width: 100%; max-width: 520px; min-height: 56px; display: flex; align-items: center; justify-content: center; padding: 10px 14px; border: 2px dashed var(--ink); color: var(--ink); font: 700 15px/1.2 var(--font-display); text-transform: uppercase; letter-spacing: .06em; text-align: center; }
 .signup-form { width: 100%; max-width: 520px; }
+.signup-inline { display: flex; min-height: 56px; border: 2px solid var(--ink); }
+.signup-inline input { flex: 1 1 auto; min-width: 0; padding: 0 14px; border: 0; border-radius: 0; background: transparent; color: var(--ink); font: 400 17px/1.2 var(--font-body); outline: none; -webkit-appearance: none; appearance: none; }
+.signup-inline input::placeholder { color: var(--ink); opacity: .55; }
+.signup-inline:focus-within { outline: 2px solid var(--ink); outline-offset: 2px; }
+.signup-inline button { flex: none; padding: 0 22px; border: 0; border-radius: 0; background: var(--ink); color: var(--accent); cursor: pointer; font: var(--w-label) 20px/1 var(--font-display); text-transform: uppercase; letter-spacing: .04em; }
+.signup-inline button:hover { opacity: .85; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 
 .exhib { color: var(--accent); gap: 20px; font: 400 19px/1.55 var(--font-body); }
 
@@ -201,6 +208,9 @@ img { display: block; }
   .intro-h { font-size: 56px; line-height: .88; margin-bottom: 24px; }
   .signup-label { font-size: 16px; }
   .signup-placeholder { min-height: 48px; font-size: 13px; }
+  .signup-inline { min-height: 48px; }
+  .signup-inline input { font-size: 16px; padding: 0 12px; }
+  .signup-inline button { font-size: 17px; padding: 0 16px; }
   .exhib { padding: 36px 24px; font-size: 16px; }
 
   .ns-box { min-height: 0; height: 340px; }

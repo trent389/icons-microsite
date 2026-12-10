@@ -17,7 +17,11 @@ reception: "Opening Reception January 8 at 6:00 PM"
 
 intro_heading: "10 years of ICONS in the making."
 signup_label: "Sign up to win an invite to the opening reception"
-# Paste the Mailchimp embedded form code here. Leave empty to show the placeholder box.
+# Where the email sign-up sends addresses: the form address from the Mailchimp ICONS page
+# (mailchi.mp/nationalsawdust/icons). Leave empty to show the placeholder box.
+signup_form_action: "https://mc.us20.list-manage.com/subscribe/landing-page?u=ad06dde7fd6a0b6d0eba1d76c&id=25d2a901aa&f_id=000c1fe7f0"
+signup_button: "Sign up"
+# Optional: paste full Mailchimp embed code here to use it instead of the form above.
 signup_embed: ""
 
 exhibition_text: |-
