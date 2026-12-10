@@ -7,8 +7,8 @@
   --paper: #F2F2F2;
   --font-display: "swiss-721-bt-condensed", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
   --font-body: "swiss-721-bt", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  /* Titles use Swiss 721 Black Condensed (900); labels and small caps use Bold Condensed (700). */
-  --w-title: 900;
+  /* Titles use Swiss 721 Black Condensed (800 in the Adobe kit); labels and small caps use Bold Condensed (700). */
+  --w-title: 800;
   --w-label: 700;
 }
 
