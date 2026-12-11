@@ -1,5 +1,6 @@
 # Jekyll settings for GitHub Pages. You shouldn't need to change these.
 title: ICONS
+url: "https://iconsbyjillsteinberg.com"
 share_image: /assets/img/share.jpg
 markdown: kramdown
 exclude:
