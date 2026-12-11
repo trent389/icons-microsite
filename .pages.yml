@@ -19,6 +19,8 @@ content:
       - { name: neighborhood, label: "Neighborhood", type: string }
       - { name: address, label: "Address", type: string }
       - { name: reception, label: "Opening reception line", type: string }
+      - { name: event_start, label: "Exhibition start date, for Google (YYYY-MM-DD)", type: string }
+      - { name: event_end, label: "Exhibition end date, for Google (YYYY-MM-DD)", type: string }
       - { name: intro_heading, label: "Big heading beside the first photo", type: string }
       - { name: signup_label, label: "Sign-up line", type: string }
       - { name: signup_form_action, label: "Mailchimp form address (from the ICONS Mailchimp page)", type: string }

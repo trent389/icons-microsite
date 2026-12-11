@@ -1,0 +1,30 @@
+{%- assign s = site.data.site -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ExhibitionEvent",
+  "name": {{ s.page_title | jsonify }},
+  "description": {{ s.page_description | jsonify }},
+  "url": {{ '/' | absolute_url | jsonify }},
+  "image": [{{ site.share_image | absolute_url | jsonify }}],
+  "startDate": {{ s.event_start | jsonify }},
+  "endDate": {{ s.event_end | jsonify }},
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "isAccessibleForFree": true,
+  "location": {
+    "@type": "Place",
+    "name": {{ s.venue | jsonify }},
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "112 Duane Street",
+      "addressLocality": "New York",
+      "addressRegion": "NY",
+      "postalCode": "10007",
+      "addressCountry": "US"
+    }
+  },
+  "organizer": { "@type": "Organization", "name": "National Sawdust", "url": "https://www.nationalsawdust.org" },
+  "creator": { "@type": "Person", "name": "Jill Steinberg" }
+}
+</script>

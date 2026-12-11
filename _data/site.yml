@@ -14,6 +14,9 @@ venue: "Bureau Gallery"
 neighborhood: "Tribeca"
 address: "112 Duane Street NYC"
 reception: "Opening Reception January 8 at 6:00 PM"
+# Exhibition dates for Google (year-month-day).
+event_start: "2027-01-08"
+event_end: "2027-01-22"
 
 intro_heading: "10 years of ICONS in the making."
 signup_label: "Sign up to win an invite to the opening reception"

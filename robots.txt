@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://iconsbyjillsteinberg.com/sitemap.xml

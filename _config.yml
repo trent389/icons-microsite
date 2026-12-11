@@ -3,6 +3,8 @@ title: ICONS
 url: "https://iconsbyjillsteinberg.com"
 share_image: /assets/img/share.jpg
 markdown: kramdown
+plugins:
+  - jekyll-sitemap
 exclude:
   - README.md
   - .pages.yml
